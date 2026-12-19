@@ -1,0 +1,9 @@
+Supplier,ABN,Invoice Number,Invoice Date,Due Date,Description,Net,GST,Total,Tax Code
+Bunnings Trade (Sample),63 901 234 280,BT-48213,02/12/2026,31/12/2026,Bunnings Trade (Sample) invoice BT-48213,312.50,31.25,343.75,GST
+Reece Plumbing Centre (Sample),41 905 678 160,RP-90311,04/12/2026,18/12/2026,Reece Plumbing Centre (Sample) invoice RP-90311,589.00,58.90,647.90,GST
+Telstra Business (Sample),86 902 468 580,TB-77120,05/12/2026,20/12/2026,Telstra Business (Sample) invoice TB-77120,136.36,13.64,150.00,GST
+Telstra Business (Sample),86 902 468 580,TB-77120,05/12/2026,20/12/2026,Telstra Business (Sample) invoice TB-77120,136.36,13.64,150.00,GST
+Metro Signage Co (Sample),92 904 321 041,MS-2291,08/12/2026,22/12/2026,Metro Signage Co (Sample) invoice MS-2291,450.00,45.00,495.00,GST
+AusPost Business (Sample),17 913 579 003,AP-551902,09/12/2026,23/12/2026,Domestic parcel post (20 parcels),80.00,8.00,88.00,GST
+AusPost Business (Sample),17 913 579 003,AP-551902,09/12/2026,23/12/2026,International parcels (6 parcels),64.50,0.00,64.50,GST-free
+Harbourside Mowing & Gardens (Sample),,0042,10/12/2026,17/12/2026,Fortnightly lawn and garden maintenance - December,220.00,0.00,220.00,GST-free

@@ -1,0 +1,8 @@
+Bill No,Supplier,Bill Date,Due Date,Terms,Location,Memo,Account,Line Description,Line Amount,Line Tax Code,Line Tax Amount,Currency Code
+BT-48213,Bunnings Trade (Sample),02/12/2026,31/12/2026,,,BillDrop: bunnings-trade-INV-48213.pdf | ABN 63 901 234 280,Cost of sales,Bunnings Trade (Sample) invoice BT-48213,312.50,GST,31.25,AUD
+RP-90311,Reece Plumbing Centre (Sample),04/12/2026,18/12/2026,,,BillDrop: reece-plumbing-RP-90311.pdf | ABN 41 905 678 160,Cost of sales,Reece Plumbing Centre (Sample) invoice RP-90311,589.00,GST,58.90,AUD
+TB-77120,Telstra Business (Sample),05/12/2026,20/12/2026,,,BillDrop: telstra-business-TB-77120.pdf | ABN 86 902 468 580,Telephone,Telstra Business (Sample) invoice TB-77120,136.36,GST,13.64,AUD
+MS-2291,Metro Signage Co (Sample),08/12/2026,22/12/2026,,,BillDrop: metro-signage-MS-2291.pdf | ABN 92 904 321 041 (INVALID) | 47% no-ABN withholding 232.65,General expenses,Metro Signage Co (Sample) invoice MS-2291,450.00,GST,45.00,AUD
+AP-551902,AusPost Business (Sample),09/12/2026,23/12/2026,,,BillDrop: supplier-bills-export.csv | ABN 17 913 579 003,Postage,Domestic parcel post (20 parcels),80.00,GST,8.00,AUD
+AP-551902,AusPost Business (Sample),09/12/2026,23/12/2026,,,BillDrop: supplier-bills-export.csv | ABN 17 913 579 003,Postage,International parcels (6 parcels),64.50,GST free,0.00,AUD
+0042,Harbourside Mowing & Gardens (Sample),10/12/2026,17/12/2026,,,BillDrop: supplier-bills-export.csv | NO ABN | 47% no-ABN withholding 103.40,Subcontractors,Fortnightly lawn and garden maintenance - December,220.00,GST free,0.00,AUD

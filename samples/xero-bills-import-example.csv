@@ -1,0 +1,8 @@
+*ContactName,EmailAddress,POAddressLine1,POAddressLine2,POAddressLine3,POAddressLine4,POCity,PORegion,POPostalCode,POCountry,*InvoiceNumber,*InvoiceDate,*DueDate,Total,InventoryItemCode,Description,*Quantity,*UnitAmount,*AccountCode,*TaxType,TaxAmount,TrackingName1,TrackingOption1,TrackingName2,TrackingOption2,Currency
+Bunnings Trade (Sample),,,,,,,,,,BT-48213,02/12/2026,31/12/2026,343.75,,Bunnings Trade (Sample) invoice BT-48213,1,343.75,300,GST on Expenses,31.25,,,,,AUD
+Reece Plumbing Centre (Sample),,,,,,,,,,RP-90311,04/12/2026,18/12/2026,647.90,,Reece Plumbing Centre (Sample) invoice RP-90311,1,647.90,300,GST on Expenses,58.90,,,,,AUD
+Telstra Business (Sample),,,,,,,,,,TB-77120,05/12/2026,20/12/2026,150.00,,Telstra Business (Sample) invoice TB-77120,1,150.00,489,GST on Expenses,13.64,,,,,AUD
+Metro Signage Co (Sample),,,,,,,,,,MS-2291,08/12/2026,22/12/2026,495.00,,Metro Signage Co (Sample) invoice MS-2291,1,495.00,429,GST on Expenses,45.00,,,,,AUD
+AusPost Business (Sample),,,,,,,,,,AP-551902,09/12/2026,23/12/2026,152.50,,Domestic parcel post (20 parcels),1,88.00,425,GST on Expenses,8.00,,,,,AUD
+AusPost Business (Sample),,,,,,,,,,AP-551902,09/12/2026,23/12/2026,,,International parcels (6 parcels),1,64.50,425,GST Free Expenses,0.00,,,,,AUD
+Harbourside Mowing & Gardens (Sample),,,,,,,,,,0042,10/12/2026,17/12/2026,220.00,,Fortnightly lawn and garden maintenance - December,1,220.00,310,GST Free Expenses,0.00,,,,,AUD
